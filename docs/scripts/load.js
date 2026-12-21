@@ -1,30 +1,33 @@
+async function getCatalog(key){
+ if(window.naviPreview)return window.naviPreview[key];
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+ try{
+  const r=await fetch('./data/'+key+'.json',{cache:'no-store',signal:controller.signal});
+  if(!r.ok)throw Error('HTTP '+r.status);
+  const raw=await r.text();
+  if(raw.length>2000000)throw Error('ファイルサイズ超過');
+  return JSON.parse(raw.replace(/^\uFEFF/,''));
+ }finally{clearTimeout(timer)}
+}
 async function boot(){
  const info=document.getElementById('notice');
- if(location.protocol==='file:'){
-  info.textContent='直接開く場合は Preview.html を使用してください。外部JSONはWebサーバー経由で読み込みます。';return;
+ if(location.protocol==='file:'&&!window.naviPreview){
+  info.textContent='直接開くときは、解凍したフォルダの Preview.html をご利用ください。';return;
  }
- const control=new AbortController();
- const timer=setTimeout(()=>control.abort(),20000);
+ document.querySelector('main').hidden=false;
+ Shops.load();
+ let data;
  try{
-  const response=await fetch('./data/events.json',{cache:'no-store',signal:control.signal});
-  if(!response.ok)throw Error('HTTP '+response.status);
-  const content=await response.text();
-  if(typeof content!=='string'||content.length>2000000)throw Error();
-  const data=Navi.read(JSON.parse(content.replace(/^\uFEFF/,'')));
-  const notices=[];
-  if(data.demo)notices.push('ゼミ用デモ ｜ 架空の情報です。基準日 '+data.today);
-  if(!data.events.length)notices.push('掲載中のイベントはありません');
-  if(data.errors.length)notices.push('データ不備 '+data.errors.length+' 件を除外。'+data.errors.slice(0,3).join(' / '));
-  info.textContent=notices.join('　');
-  document.querySelector('main').hidden=false;
-  startApp(data);
-  if(!data.demo)setInterval(()=>{if(data.today!==Navi.dateJP(new Date())){info.textContent='日付が変わりました。最新情報を確認するにはページを再読み込みしてください。'}},60000);
- }catch(error){
-  document.querySelector('main').hidden=true;
-  console.error(error);
-  info.textContent='イベントを表示できません。data/events.json の配置と内容をご確認ください。';
-  const retry=document.createElement('button');retry.textContent='再試行';retry.onclick=()=>location.reload();info.append(retry);
- }finally{clearTimeout(timer)}
+  data=Navi.read(await getCatalog('events'));
+  info.textContent=data.demo?'確認用 ｜ 店舗は調査時点の未確認情報です。イベントは架空です。基準日 '+data.today:'';
+  if(data.errors.length)info.textContent+=' イベントの不備 '+data.errors.length+' 件を除外。';
+ }catch{
+  data=Navi.read({events:[]});
+  info.textContent='イベントを読み込めません。data/events.json を確認してください。店舗検索は利用できます。';
+ }
+ document.getElementById('event-summary').textContent=data.events.length?'掲載中のイベント '+data.events.length+'件':'掲載中のイベントはありません。';
+ startApp(data);
+ if(!data.demo)setInterval(()=>{if(data.today!==Navi.dateJP(new Date()))info.textContent='日付が変わりました。ページを再読み込みしてください。'},60000);
 }
 document.addEventListener('error',e=>{
  if(e.target instanceof HTMLImageElement){e.target.hidden=true;e.target.parentElement.style.background='#f4eadf'}

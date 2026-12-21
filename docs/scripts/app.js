@@ -468,7 +468,7 @@ function startApp(data) {
   function renderShopMapPanel(selectedId) {
     state.selectedMapEventId = selectedId;
     const selected = EVENTS.find((ev) => ev.id === selectedId) || EVENTS[0];
-    if(!selected){areaDetailPanel.textContent='掲載中の店舗はありません。';return}
+    if(!selected){areaDetailPanel.textContent='掲載中のイベント会場はありません。';return}
     const selectedCat = CATEGORIES[selected.category];
 
     areaDetailPanel.innerHTML = `
@@ -666,7 +666,7 @@ function startApp(data) {
     state.category = 'all';
     state.area = 'all';
     state.search = ''; state.sort=sortSelect.value='featured';
-    searchInput.value = '';
+    if(document.getElementById('search-scope').value==='events')searchInput.value = '';
     renderCategoryTabs();
     renderAreaPills();
     renderEventsGrid();
@@ -682,12 +682,14 @@ function startApp(data) {
     // Search
     searchForm.addEventListener('submit', (e) => {
       e.preventDefault();
+      if(document.getElementById('search-scope').value==='stores'){if(state.search){state.search='';renderEventsGrid()}return;}
       state.search = searchInput.value;
       renderEventsGrid();
       document.getElementById('events').scrollIntoView({ behavior: 'smooth' });
     });
 
     searchInput.addEventListener('input', () => {
+      if(document.getElementById('search-scope').value==='stores'){if(state.search){state.search='';renderEventsGrid()}return;}
       state.search = searchInput.value;
       renderEventsGrid();
     });
@@ -908,7 +910,6 @@ function startApp(data) {
      Initialize App
   ------------------------------------------------------- */
   function init() {
-    document.getElementById('hero-event-count').textContent = EVENTS.length;
     renderGenreIndex();
     renderPickups();
     renderCategoryTabs();

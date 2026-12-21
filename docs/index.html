@@ -200,10 +200,10 @@
       </a>
 
       <nav class="header-nav" aria-label="メインナビゲーション">
-        <a href="#genre-index" class="nav-link">ジャンル目次</a>
+        <a href="#stores" class="nav-link">店舗・施設</a>
         <a href="#pickup" class="nav-link">特集</a>
         <a href="#events" class="nav-link">イベント一覧</a>
-        <a href="#area-map" class="nav-link">お店マップ</a>
+        <a href="#area-map" class="nav-link">会場マップ</a>
         <a href="#mood-finder" class="nav-link">お楽しみガチャ</a>
       </nav>
 
@@ -254,12 +254,12 @@
           <!-- Simple Keyword Search -->
           <div class="hero-search-panel">
             <form id="hero-search-form" class="search-box" role="search">
-              <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <select id="search-scope" aria-label="検索対象"><option value="stores">店舗</option><option value="events">イベント</option></select><svg hidden class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               <input
                 id="search-input"
                 type="search"
-                placeholder="お店やイベント名で探す（例：カフェ、温泉、マルシェ…）"
-                aria-label="イベントを検索"
+                placeholder="店名・住所・業種で検索"
+                aria-label="キーワード"
               />
               <button type="submit" class="search-submit-btn">探す</button>
             </form>
@@ -275,13 +275,27 @@
             />
             
             <div class="hero-floating-card floating-bottom">
-              <div class="floating-stat-num" id="hero-event-count">0</div>
-              <div class="floating-stat-label">現在掲載中の<br />お出かけ情報</div>
+              <div class="floating-stat-num" id="store-count">…</div>
+              <div class="floating-stat-label">掲載中の<br />店舗・施設</div>
             </div>
           </div>
         </div>
       </div>
     </section>
+<section id="stores" class="container">
+ <span class="section-eyebrow">LOCAL DIRECTORY</span>
+ <h2 class="section-title">店舗・施設を探す</h2>
+ <div class="store-tools">
+  <input id="store-query" aria-label="店舗検索" type="search" placeholder="店名・住所・業種を入力">
+  <select id="store-group" aria-label="店舗分類"><option value="">すべての分類</option></select>
+  <button id="store-clear">クリア</button>
+ </div>
+ <p id="store-result" role="status"></p>
+ <div id="store-list"></div>
+ <button hidden id="store-more">さらに表示</button>
+ <a href="#events" id="event-summary">イベント一覧へ</a>
+</section>
+
 
     <!-- =========================================================
          GENRE DIRECTORY INDEX ("まずはここから！ジャンル目次")
@@ -386,7 +400,7 @@
         <div class="section-header reveal">
           <div>
             <span class="section-eyebrow">REAL LOCATION MAP</span>
-            <h2 class="section-title">お店・施設の場所がわかる福知山マップ</h2>
+            <h2 class="section-title">イベント会場マップ</h2>
           </div>
           <p class="section-desc">地図上のピンや右側の一覧を押すと、それぞれのお店・施設の場所と詳細を確認できます。</p>
         </div>
@@ -547,5 +561,6 @@
 <script src="./scripts/catalog.js"></script>
 <script src="./scripts/data.js"></script>
 <script src="./scripts/app.js"></script>
+<script src="./scripts/stores.js"></script>
 <script src="./scripts/load.js"></script>
 </body></html>
