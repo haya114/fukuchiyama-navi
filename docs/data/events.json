@@ -1,0 +1,12 @@
+{
+  "demo": true,
+  "referenceDate": "2027-01-09",
+  "events": [
+    {"id":"demo-01","title":"城下町のコーヒー飲み比べ","venue":"サンプル珈琲店","category":"gourmet","area":"castle","startDate":"2027-01-09","time":"10:00〜14:00","isPickup":true,"price":"500円","excerpt":"浅煎りと深煎り、二つの香りを比べる小さな試飲会。","tags":["カフェ","珈琲"]},
+    {"id":"demo-02","title":"冬の星空さんぽ","venue":"サンプル広場","category":"culture","area":"yakuno","dates":["2027-01-10","2027-01-17"],"time":"18:30〜20:00","isPickup":true,"price":"無料","excerpt":"冬の星座を探しながら夜の広場を歩きます。"},
+    {"id":"demo-03","title":"川辺の灯り展","venue":"サンプル遊歩道","category":"festival","area":"oeyama","startDate":"2027-01-09","endDate":"2027-01-12","time":"17:00〜20:00","isPickup":true,"price":"無料","excerpt":"手作りの灯籠が川沿いに並ぶ四日間。"},
+    {"id":"demo-04","title":"公園の手作り市","venue":"サンプル公園","category":"shopping","area":"sandanike","startDate":"2027-01-11","time":"09:00〜13:00","excerpt":"布小物や木の器が並ぶ青空市。"},
+    {"id":"demo-05","title":"朝のサイクリング","venue":"サンプル運動場","category":"sports","area":"sandanike","startDate":"2027-01-10","time":"08:00〜09:00","excerpt":"初心者向けの短いコースを巡ります。"},
+    {"id":"demo-06","title":"冬のゆず湯","venue":"サンプル温浴施設","category":"onsen","area":"yakuno","startDate":"2027-01-09","time":"終日","excerpt":"ゆずの香りを楽しむ季節の湯。"}
+  ]
+}
