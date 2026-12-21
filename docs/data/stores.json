@@ -1,0 +1,860 @@
+{
+  "stores": [
+    {
+      "storeId": "S3ad686fa4221a40a6fcd",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "酒ト肴ト 若旦那。",
+      "address": "京都府福知山市篠尾新町2丁目11",
+      "website": "https://nasu-club.com/"
+    },
+    {
+      "storeId": "S23e17b04480a9b5e6822",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "上方人情酒場 ちりとてちん",
+      "address": "京都府福知山市旭ヶ丘77",
+      "website": "https://www.nasu-club.com/"
+    },
+    {
+      "storeId": "S1fab085e6365844c02f2",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "めしと酒 大衆食堂 マルケイ",
+      "address": "京都府福知山市駅前町377 高橋ビル1階",
+      "website": "https://www.nasu-club.com/"
+    },
+    {
+      "storeId": "Scfd0f0d20247d5b865ab",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "隠れ家屋敷 なすの与一",
+      "address": "京都府福知山市篠尾4-3",
+      "website": "http://www.nasu-club.com/"
+    },
+    {
+      "storeId": "Sbea25bd67ac77e8ab737",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "とりなご 久兵衛",
+      "address": "京都府福知山市下柳12",
+      "website": "https://www.torinago.com/"
+    },
+    {
+      "storeId": "Sa437dee97890a54e921c",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "鳥名子（とりなご） 福知山本店",
+      "address": "京都府福知山市中ノ233-11",
+      "website": "http://www.torinago.com/"
+    },
+    {
+      "storeId": "S25bb4a73fa5b5ffa3373",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "極楽秘密酒場 闇市倶楽部 西舞鶴店",
+      "address": "京都府舞鶴市字引土280-3",
+      "website": "https://maizuru.mypl.net/shop/00000371928/"
+    },
+    {
+      "storeId": "S92f4ed1653921f805844",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "旬魚の蔵 樽屋",
+      "address": "京都府舞鶴市浜406-2 五条ハイツ1階",
+      "website": "https://maizuru.mypl.net/shop/00000371928/"
+    },
+    {
+      "storeId": "S57a1f4cc3114e59bf89a",
+      "group": "飲食・カフェ",
+      "subcategory": "居酒屋",
+      "name": "晴久 haru-kyu",
+      "address": "京都府舞鶴市浜570",
+      "website": "https://haru-kyu.com/"
+    },
+    {
+      "storeId": "S1beabf6ad6399d37447c",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "きらめき",
+      "address": "京都府福知山市南岡町411",
+      "website": "https://kirameki-mirai.co.jp/index.php"
+    },
+    {
+      "storeId": "S514bb2a35ff579b70171",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "ラーメン１こく",
+      "address": "京都府福知山市かしの木台1-1-3",
+      "website": ""
+    },
+    {
+      "storeId": "S213e27a39a4cc5cb5440",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "ふくちあん",
+      "address": "京都府福知山市駅南町3-48",
+      "website": "https://fukuchian.jp"
+    },
+    {
+      "storeId": "S4d3055b06eccb2099db9",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "ラーメン藤",
+      "address": "京都府福知山市字堀小字下高田2353-1",
+      "website": ""
+    },
+    {
+      "storeId": "S90228c4e7804f7b694d5",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "ぐうりんだい",
+      "address": "京都府福知山市駅前町3",
+      "website": ""
+    },
+    {
+      "storeId": "S79b4cc03bda094a6b3cc",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "第一朝日",
+      "address": "京都府福知山市字堀小字下高田2374-8",
+      "website": ""
+    },
+    {
+      "storeId": "S3fd26dfaa610875b14a5",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "格別屋",
+      "address": "京都府福知山市東羽合町117",
+      "website": "http://kakubetsuya.com"
+    },
+    {
+      "storeId": "S7b6377285890afeef121",
+      "group": "飲食・カフェ",
+      "subcategory": "ラーメン",
+      "name": "天下１品",
+      "address": "京都府福知山市篠尾新町4-81",
+      "website": ""
+    },
+    {
+      "storeId": "Sac19ddc609df6409f389",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "あじくら",
+      "address": "京都府福知山市厚中町121",
+      "website": "https://ajikura.bsj.jp/"
+    },
+    {
+      "storeId": "Se436bc8bf6021d46b8b9",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "一ゑん",
+      "address": "京都府福知山市土師宮町1-93",
+      "website": "https://share.google/s1XHBUziMn9FTECTg"
+    },
+    {
+      "storeId": "S175315fde51f55b7f797",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "和食さと",
+      "address": "京都府福知山市東羽合町1",
+      "website": "https://www.sato-res.com/"
+    },
+    {
+      "storeId": "Sb2885a68f9ee35e51eea",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "大戸屋",
+      "address": "京都府福知山市東羽合150",
+      "website": "https://www.ootoya.com/"
+    },
+    {
+      "storeId": "S44ff6a30e1effb7c70c9",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "珉珉",
+      "address": "京都府福知山市末広町2-29",
+      "website": "https://share.google/4OTLDGiqR0fCJGOU3"
+    },
+    {
+      "storeId": "S337978aa65920b7db481",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "高木焼肉",
+      "address": "京都府福知山市駅南町２丁目２５０",
+      "website": "https://share.google/RT1PPerQRpE65TFCA"
+    },
+    {
+      "storeId": "S71332b5f0e328d3319bc",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "たらふく",
+      "address": "京都府福知山市字堀小字馬場2538-2",
+      "website": "https://share.google/I6ZaNxjBgJiOERwPs"
+    },
+    {
+      "storeId": "Sf3789d5b6cc45c724ddf",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "KFC",
+      "address": "京都府福知山市堀小字今岡2692",
+      "website": "https://share.google/nXtXZXa3J7sZ1lo8P"
+    },
+    {
+      "storeId": "Sb0130b9cbf0704960465",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "マクドナルド",
+      "address": "京都府福知山市篠尾北羽合1220",
+      "website": "https://share.google/4jTXgQGVIPb4d12PX"
+    },
+    {
+      "storeId": "S6556f4c41688716e134e",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "なか卯",
+      "address": "京都府福知山市字堀2489-1",
+      "website": "https://share.google/OzyG5z27Y8PkF5nxJ"
+    },
+    {
+      "storeId": "S9e8cfa079fce3e99f713",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "くら寿司",
+      "address": "京都府福知山市篠尾115-7",
+      "website": "https://share.google/98i6HmUhvQL5mHNU8"
+    },
+    {
+      "storeId": "S5513e19de48fc1986297",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "かつ庵",
+      "address": "京都府福知山市駅南町3-118-1",
+      "website": "https://share.google/XLb5HCAZGav82uLQq"
+    },
+    {
+      "storeId": "Se5ec3d430529a6981c57",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "吉野家",
+      "address": "京都府福知山市駅南町3丁目61-1",
+      "website": "https://share.google/gUArzyuAAYoSICADu"
+    },
+    {
+      "storeId": "S4a197bf964963b4728f1",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "すき家",
+      "address": "京都府福知山市駅南町3-139",
+      "website": "https://share.google/jlf2RnNbpLqbc1hhI"
+    },
+    {
+      "storeId": "S87b5ee3cb6a2322804d9",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "ビストロQ",
+      "address": "京都府福知山市厚中町220 厚中ビル1階",
+      "website": "https://share.google/5mjKdNosOv0p3luxT"
+    },
+    {
+      "storeId": "S7b7143ff00b320b38994",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "魚辰",
+      "address": "京都府福知山市内記51-85",
+      "website": "https://share.google/qznIhEhI2kHjPGM2X"
+    },
+    {
+      "storeId": "S284849682c2c73ec860b",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "やきにくの丹の吉",
+      "address": "京都府福知山市土師宮町1-216",
+      "website": "https://share.google/TvKggVJD7ApJYPGYt"
+    },
+    {
+      "storeId": "S4c70be1a35e7991a8432",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "竹葉",
+      "address": "京都府福知山市堀2315",
+      "website": "https://share.google/LnseByMWuE5XjIi8f"
+    },
+    {
+      "storeId": "Sb8d6bf71bdd81fc79c58",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "ともしげ",
+      "address": "京都府福知山市土師新町3丁目13-1",
+      "website": "https://share.google/2jp0ep7Z8B0J8uxxt"
+    },
+    {
+      "storeId": "S385b1ad2633abd2b5fa8",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "いるぱち",
+      "address": "京都府福知山市堀2344-1",
+      "website": "https://share.google/nkZgWJKjnYrg8jpMP"
+    },
+    {
+      "storeId": "Sc33c163be788158f3e33",
+      "group": "飲食・カフェ",
+      "subcategory": "飲食店",
+      "name": "谷牧場",
+      "address": "京都府福知山市旭が丘105",
+      "website": "https://nikuhack.jp/"
+    },
+    {
+      "storeId": "S04da35e057c17224b10c",
+      "group": "飲食・カフェ",
+      "subcategory": "カフェ",
+      "name": "ホアンカン",
+      "address": "京都府福知山市篠尾新町3-7-2",
+      "website": "https://hoankan.jimdofree.com/"
+    },
+    {
+      "storeId": "S61ccff50bf83b9c629a3",
+      "group": "飲食・カフェ",
+      "subcategory": "カフェ",
+      "name": "Cafe Me'",
+      "address": "京都府福知山市東羽合町156-1",
+      "website": "https://share.google/KzdJqjX11Rq3fR6Mq"
+    },
+    {
+      "storeId": "Sdd9d5506dab19228a693",
+      "group": "飲食・カフェ",
+      "subcategory": "カフェ",
+      "name": "BAKE & CAFE Loople",
+      "address": "京都府福知山市末広町5-7-1",
+      "website": "https://share.google/TfwxGHnZPCbgaL4UI"
+    },
+    {
+      "storeId": "Sedcd8da33a781fd9b3db",
+      "group": "飲食・カフェ",
+      "subcategory": "カフェ",
+      "name": "古本と珈琲 モジカ",
+      "address": "京都府福知山市東中ノ町28-3",
+      "website": "https://share.google/sTVJh18QDWcrTvly7"
+    },
+    {
+      "storeId": "S8b070ac6fa5291141533",
+      "group": "飲食・カフェ",
+      "subcategory": "カフェ",
+      "name": "ビリオンコーヒー",
+      "address": "京都府福知山市字篠尾湯原961-45",
+      "website": "https://share.google/XMBjYZAf3qNdbrEEI"
+    },
+    {
+      "storeId": "S4ec6783a4fc5946ee02c",
+      "group": "飲食・カフェ",
+      "subcategory": "その他",
+      "name": "あまづきっちん",
+      "address": "京都府福知山市字上天津1915",
+      "website": "https://share.google/osVwRnHCFebr5V6IL"
+    },
+    {
+      "storeId": "S66598d76db456d6a7e46",
+      "group": "飲食・カフェ",
+      "subcategory": "その他",
+      "name": "岸晴（弁当屋）",
+      "address": "京都府福知山市中ノ31-8",
+      "website": "https://kishiharu.com/"
+    },
+    {
+      "storeId": "S73febae2882f71e5481c",
+      "group": "ショッピング",
+      "subcategory": "その他",
+      "name": "フレッシュバザール",
+      "address": "京都府福知山市駅前町213",
+      "website": "https://www.satake-japan.co.jp/"
+    },
+    {
+      "storeId": "Scf6479a6f5970f12f062",
+      "group": "ショッピング",
+      "subcategory": "その他",
+      "name": "足立音衛門（お菓子屋）",
+      "address": "京都府福知山市内記44-18",
+      "website": "https://www.otoemon.com/"
+    },
+    {
+      "storeId": "S011db5d66a97f8fae8d2",
+      "group": "ショッピング",
+      "subcategory": "その他",
+      "name": "フレスポ",
+      "address": "京都府福知山市字篠尾115-7",
+      "website": "https://www.e-frespo.com/fukuchiyama/"
+    },
+    {
+      "storeId": "S8187062434c3aac635d9",
+      "group": "ショッピング",
+      "subcategory": "その他",
+      "name": "里の駅みたけ",
+      "address": "京都府福知山市字一ノ宮564",
+      "website": "https://share.google/WuT4gkw4jHo0nyX9S"
+    },
+    {
+      "storeId": "S40abbf2227c3ffc0c9ce",
+      "group": "ショッピング",
+      "subcategory": "その他",
+      "name": "精肉・猪肉・鹿肉の店 浜",
+      "address": "京都府福知山市字立原908-28",
+      "website": "https://share.google/71sG2zBnUXL2EuIku"
+    },
+    {
+      "storeId": "S6baabdd55d0ca0a89bdc",
+      "group": "ショッピング",
+      "subcategory": "商業施設・ショッピング施設",
+      "name": "ビエラ福知山",
+      "address": "京都府福知山市駅前町439",
+      "website": "https://www.jrwd.co.jp/vierra/fukuchiyama.html"
+    },
+    {
+      "storeId": "S755dfba0260c48ebf36c",
+      "group": "ショッピング",
+      "subcategory": "商業施設・ショッピング施設",
+      "name": "銀鈴ビル",
+      "address": "京都府福知山市駅前町3",
+      "website": "https://www.ginrei-kyoto.com/"
+    },
+    {
+      "storeId": "S247bd4e0e31d61f71110",
+      "group": "ショッピング",
+      "subcategory": "商業施設・ショッピング施設",
+      "name": "アビタウン福知山",
+      "address": "京都府福知山市東羽合町149",
+      "website": "https://avix.ne.jp/"
+    },
+    {
+      "storeId": "S8368002af515fe33cfcb",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "PLANT-3 福知山店",
+      "address": "京都府福知山市字多保市小字手次114-13",
+      "website": "https://www.plant-co.jp/"
+    },
+    {
+      "storeId": "Sbce175620cce633c90ea",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "Joshin 福知山店",
+      "address": "京都府福知山市字岩井小字秋道81-1",
+      "website": "https://shop.joshin.co.jp/"
+    },
+    {
+      "storeId": "S099fa9d85356d94dfbc9",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "ヤマダデンキ テックランド福知山店",
+      "address": "京都府福知山市駅前町506",
+      "website": "https://www.yamada-denki.jp/"
+    },
+    {
+      "storeId": "Sf2af3138c728243c4b25",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "ホームセンタージュンテンドー新福知山店",
+      "address": "京都府福知山市新庄11-1",
+      "website": "https://www.juntendo.co.jp/"
+    },
+    {
+      "storeId": "S8938e8661cd1ac01edc9",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "福知山ハウジング",
+      "address": "京都府福知山市広峯町22 ニコニコプラザ2階",
+      "website": "https://www.fukuchiyama-housing.com/"
+    },
+    {
+      "storeId": "Sbd818d1b37f90972098a",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "ユニクロ福知山店",
+      "address": "京都府福知山市東羽合町149",
+      "website": "https://www.uniqlo.com/jp/ja/"
+    },
+    {
+      "storeId": "Se2a1b4fa4ddfdfac3fc0",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "Crouka",
+      "address": "京都府福知山市堀今岡6 ゆらのガーデン内",
+      "website": "https://www.crouka.com/"
+    },
+    {
+      "storeId": "S8c86dd57cc1a78aa837d",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "あそVIVA本店",
+      "address": "京都府福知山市字堀小字上高田2146-1",
+      "website": "https://sap-f.com/"
+    },
+    {
+      "storeId": "S1b35465f36eb84f76a60",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "イオン福知山店",
+      "address": "京都府福知山市岩井79-8",
+      "website": "https://www.aeon.com/"
+    },
+    {
+      "storeId": "S3b20ad2b224596550210",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "ニトリ福知山店",
+      "address": "京都府福知山市岩井80-12",
+      "website": "https://www.nitori-net.jp/"
+    },
+    {
+      "storeId": "S09756c16c349402be0f3",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "MEGAドン・キホーテ福知山店",
+      "address": "京都府福知山市字荒河9-19",
+      "website": "https://www.donki.com/"
+    },
+    {
+      "storeId": "S05120dc73567f739c444",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "バザールタウン福知山",
+      "address": "京都府福知山市字堀小字上高田2155-1",
+      "website": "https://www.sato-kyoto.com/"
+    },
+    {
+      "storeId": "Sf813916bb8741bee1913",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "ミツワストアー",
+      "address": "",
+      "website": "https://www.mitsuwa-store.com/"
+    },
+    {
+      "storeId": "S253d0d7b90c1a143f172",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "三ツ丸ストア",
+      "address": "京都府福知山市篠尾新町3丁目116-1",
+      "website": "http://www.mitsumaru-store.sakura.ne.jp/"
+    },
+    {
+      "storeId": "S8558161280c5a2202855",
+      "group": "ショッピング",
+      "subcategory": "小売店・専門店",
+      "name": "インテルナモリイ",
+      "address": "京都府福知山市岩井54",
+      "website": "https://morii.co/news.php"
+    },
+    {
+      "storeId": "Sd29a1bd0716d91714d44",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "ヒマラヤ福知山店",
+      "address": "京都府福知山市駅前町504",
+      "website": "https://www.himaraya.co.jp/"
+    },
+    {
+      "storeId": "Sbbca5d1e0973d5576901",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "ブックオフ福知山駅南町店",
+      "address": "京都府福知山市駅南町2-20",
+      "website": "https://www.bookoff.co.jp/"
+    },
+    {
+      "storeId": "Se2582b5b6fcdd3bbe673",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "リサイクルマート福知山店",
+      "address": "京都府福知山市土師宮町1-98-1",
+      "website": "https://www.recyclemart.jp/"
+    },
+    {
+      "storeId": "S44aa0b1ec747f27f6178",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "はるやま福知山店",
+      "address": "京都府福知山市北羽合1220",
+      "website": "https://www.haruyama-co.jp/"
+    },
+    {
+      "storeId": "S1236c28e3b94db75f2b4",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "洋服の青山 福知山店",
+      "address": "京都府福知山市駅南町3丁目137",
+      "website": "https://www.y-aoyama.jp/"
+    },
+    {
+      "storeId": "S09c117d8e3b8925ab5ff",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "しまむら福知山店",
+      "address": "京都府福知山市字篠尾小字羽合ノ下1227-2",
+      "website": "https://www.shimamura.gr.jp/"
+    },
+    {
+      "storeId": "Sf973919d3913474cf799",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "メガネの三城 福知山店",
+      "address": "京都府福知山市厚東町30",
+      "website": "https://www.paris-miki.co.jp/"
+    },
+    {
+      "storeId": "S4825a366240ad54d403b",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "マキノ眼鏡店",
+      "address": "京都府福知山市和久市町138",
+      "website": "https://makino1894.com/"
+    },
+    {
+      "storeId": "S395fafdca10fe96a198c",
+      "group": "ショッピング",
+      "subcategory": "専門店・スポーツ・リユース",
+      "name": "ペッツパーク福知山店",
+      "address": "京都府福知山市岩井85-1",
+      "website": "https://www.petspark.co.jp/"
+    },
+    {
+      "storeId": "S96d60c776c49c3bbe291",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "JINS",
+      "address": "京都府福知山市字篠尾115-7 フレスポ福知山1階",
+      "website": "https://www.jins.com/jp/"
+    },
+    {
+      "storeId": "Saa2a0aa6d3ebece3f436",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "ABC-MART",
+      "address": "京都府福知山市字篠尾115-7 フレスポ福知山",
+      "website": "https://www.abc-mart.net/"
+    },
+    {
+      "storeId": "S828a0bce69d60e020ce2",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "ハニーズ",
+      "address": "京都府福知山市字篠尾115-7 フレスポ福知山1階",
+      "website": "https://www.honeys.co.jp/"
+    },
+    {
+      "storeId": "S1480245b7c4c8ed3d884",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "マックハウス",
+      "address": "京都府福知山市字篠尾115-7 フレスポ福知山",
+      "website": "https://www.mac-house.co.jp/"
+    },
+    {
+      "storeId": "S16c12524302fa345fa8b",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "バースデイ",
+      "address": "京都府福知山市字篠尾115-7 フレスポ福知山",
+      "website": "https://www.shimamura.gr.jp/birthday/"
+    },
+    {
+      "storeId": "S09484dcd57f43ba35da4",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "セリア",
+      "address": "京都府福知山市字篠尾115-7 フレスポ福知山",
+      "website": "https://www.seria-group.com/"
+    },
+    {
+      "storeId": "Sec97cb88382a58ed6e0e",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "GU",
+      "address": "京都府福知山市篠尾961-45",
+      "website": "https://www.gu-global.com/jp/ja/"
+    },
+    {
+      "storeId": "S1e0f512cb5d63b002a14",
+      "group": "ショッピング",
+      "subcategory": "フレスポ福知山内の個別店舗",
+      "name": "たから弥",
+      "address": "京都府福知山市字篠尾115-7 フレスポ福知山",
+      "website": "https://www.takaraya-kimono.com/"
+    },
+    {
+      "storeId": "S06191feee750ca68e465",
+      "group": "スポーツ・レジャー",
+      "subcategory": "ジム",
+      "name": "シナジム",
+      "address": "京都府福知山市土1 さとうビル2階",
+      "website": "https://synergym.jp/fukuchiyama/"
+    },
+    {
+      "storeId": "S801318440a27f5bfa5c6",
+      "group": "スポーツ・レジャー",
+      "subcategory": "ジム",
+      "name": "ライフフィット",
+      "address": "京都府福知山市篠尾115-7 フレスポ福知山2階",
+      "website": "https://lifefit.tech/store/fukuchiyama/"
+    },
+    {
+      "storeId": "S17494af622dfaa74345f",
+      "group": "スポーツ・レジャー",
+      "subcategory": "ジム",
+      "name": "ワールドプラスジム",
+      "address": "京都府福知山市篠尾新町1丁目38",
+      "website": "https://www.worldplus-gym.com/"
+    },
+    {
+      "storeId": "Sef6811e5517f5d9202bf",
+      "group": "スポーツ・レジャー",
+      "subcategory": "ジム",
+      "name": "ラセン",
+      "address": "京都府福知山市大内1767 THE610BASE 2階",
+      "website": "https://rasen-gym.com/"
+    },
+    {
+      "storeId": "S71b277eda330305c20a2",
+      "group": "スポーツ・レジャー",
+      "subcategory": "その他",
+      "name": "福知山温泉",
+      "address": "京都府福知山市字長田81-13",
+      "website": "https://share.google/N9g6uwES1s2C68CQl"
+    },
+    {
+      "storeId": "Sa2f8f02055bc1ad98a92",
+      "group": "スポーツ・レジャー",
+      "subcategory": "その他",
+      "name": "ダラム800",
+      "address": "京都府福知山市字堀小字下高田2347",
+      "website": "https://www.p-world.co.jp/kyoto/durham800.htm"
+    },
+    {
+      "storeId": "Se9280d5776334f0d8a2d",
+      "group": "スポーツ・レジャー",
+      "subcategory": "その他",
+      "name": "ニューラッキー",
+      "address": "京都府福知山市末広町1-23",
+      "website": "https://www.p-world.co.jp/kyoto/new-lucky.htm"
+    },
+    {
+      "storeId": "Sccb403b8be2680bbd6ca",
+      "group": "スポーツ・レジャー",
+      "subcategory": "その他",
+      "name": "ニコニコプラザ",
+      "address": "京都府福知山市広峯町22",
+      "website": "https://share.google/44Z5lnh7RSSBnx6Zy"
+    },
+    {
+      "storeId": "S853ce2930532e49c204a",
+      "group": "スポーツ・レジャー",
+      "subcategory": "レジャー・娯楽施設",
+      "name": "サンケイボウル",
+      "address": "京都府福知山市字堀小字下高田2346",
+      "website": "https://sap-f.com/"
+    },
+    {
+      "storeId": "S8c86dd57cc1a78aa837d",
+      "group": "スポーツ・レジャー",
+      "subcategory": "レジャー・娯楽施設",
+      "name": "あそVIVA本店",
+      "address": "京都府福知山市字堀小字上高田2146-1",
+      "website": "https://sap-f.com/"
+    },
+    {
+      "storeId": "S0177de64a678f3c137c1",
+      "group": "スポーツ・レジャー",
+      "subcategory": "レジャー・娯楽施設",
+      "name": "サンケイバッティングセンター",
+      "address": "京都府福知山市堀小字上高田2148-1",
+      "website": "https://sap-f.com/"
+    },
+    {
+      "storeId": "S92477a82605ec671e8b2",
+      "group": "地域イベント",
+      "subcategory": "イベント",
+      "name": "福知山マラソン",
+      "address": "京都府福知山市字猪崎377-1",
+      "website": "https://fukuchiyama-marathon.com/"
+    },
+    {
+      "storeId": "S0eb0d910e9d80e9c8d8a",
+      "group": "地域イベント",
+      "subcategory": "イベント",
+      "name": "大江町和紙伝承館",
+      "address": "京都府福知山市大江町二俣1883",
+      "website": "https://dokkoise.com/category/event/"
+    },
+    {
+      "storeId": "S6eabae21072d8929964e",
+      "group": "地域イベント",
+      "subcategory": "イベント",
+      "name": "FLOOP（女性支援）",
+      "address": "イベントによって住所が違う",
+      "website": "https://fukuchiyama-floop.com/"
+    },
+    {
+      "storeId": "S2ee54c8ec9656f0c480f",
+      "group": "地域イベント",
+      "subcategory": "イベント",
+      "name": "THE610BASE",
+      "address": "京都府福知山市字大内1767",
+      "website": "https://the610base.jp/"
+    },
+    {
+      "storeId": "S75d667fe9265ad4524cb",
+      "group": "住まい・宿泊",
+      "subcategory": "不動産",
+      "name": "ハウジングピア",
+      "address": "京都府福知山市篠尾5-1",
+      "website": "https://www.e-a-site.com/event_info/showroom/?sr_id=35"
+    },
+    {
+      "storeId": "S06079fc988cc60049810",
+      "group": "住まい・宿泊",
+      "subcategory": "不動産",
+      "name": "はしはうす",
+      "address": "京都府福知山市字土1117-287",
+      "website": "https://www.hashikoh.co.jp/event/"
+    },
+    {
+      "storeId": "Sda3ce3edc8f8b511242e",
+      "group": "住まい・宿泊",
+      "subcategory": "不動産",
+      "name": "福知山小谷産業",
+      "address": "京都府福知山市字荒河小字狭間4-3",
+      "website": "https://fukuchiyama-kotani.jp/event/"
+    },
+    {
+      "storeId": "Sd94993fb57bc1a9a0b5e",
+      "group": "住まい・宿泊",
+      "subcategory": "不動産",
+      "name": "有限会社野崎工務店",
+      "address": "",
+      "website": "https://www.ie-miru.jp/areas/kyoto/area/1257"
+    },
+    {
+      "storeId": "S9d5e8d654c846dbea1b7",
+      "group": "住まい・宿泊",
+      "subcategory": "その他",
+      "name": "サンホテル",
+      "address": "京都府福知山市堀2080",
+      "website": "https://s-b-hotel.co.jp/event.php"
+    },
+    {
+      "storeId": "S906b281048c16c4177b6",
+      "group": "住まい・宿泊",
+      "subcategory": "その他",
+      "name": "アークホテル",
+      "address": "京都府福知山市末広町1丁目24",
+      "website": "https://www.f-ark.com/sp/"
+    },
+    {
+      "storeId": "S2dda3ca93ecfc1c9f4cb",
+      "group": "住まい・宿泊",
+      "subcategory": "その他",
+      "name": "ロイヤルヒル",
+      "address": "京都府福知山市字土師小字澤居山176",
+      "website": "https://royalhill-fukuchiyama.com/news/"
+    }
+  ]
+}
