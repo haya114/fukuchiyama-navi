@@ -18,7 +18,6 @@ function startApp(data) {
     favorites: loadFavorites()
   };
 
-  let openingTimer = null;
   let toastTimer = null;
   let leafletMap = null;
   const mapMarkers = Object.create(null);
@@ -26,17 +25,9 @@ function startApp(data) {
   /* -------------------------------------------------------
      DOM References
   ------------------------------------------------------- */
-  const openingOverlay = document.getElementById('opening-overlay');
-  const skipOpeningBtn = document.getElementById('skip-opening-btn');
-  const replayOpeningBtn = document.getElementById('replay-opening-btn');
-
   const searchForm = document.getElementById('hero-search-form');
   const searchInput = document.getElementById('search-input');
 
-  const genreIndexGrid = document.getElementById('genre-index-grid');
-  const genreAllBtn = document.querySelector('.genre-all-btn');
-
-  const moodChips = document.querySelectorAll('.mood-chip');
   const randomPickBtn = document.getElementById('random-pick-btn');
   const moodResultBox = document.getElementById('mood-result-box');
 
@@ -85,28 +76,6 @@ function startApp(data) {
     } catch {
       showToast('保存制限のため、この画面内のみ有効です');
     }
-  }
-
-  /* -------------------------------------------------------
-     Opening Animation Controller (2.95s smooth sequence)
-  ------------------------------------------------------- */
-  function startOpeningAnimation() {
-    clearTimeout(openingTimer);
-    document.body.classList.add('is-opening-active');
-    openingOverlay.classList.remove('is-hidden');
-    openingOverlay.classList.add('is-replaying');
-
-    // Force reflow so all CSS keyframe animations restart cleanly
-    void openingOverlay.offsetWidth;
-    openingOverlay.classList.remove('is-replaying');
-
-    openingTimer = setTimeout(closeOpeningAnimation, 3000);
-  }
-
-  function closeOpeningAnimation() {
-    clearTimeout(openingTimer);
-    openingOverlay.classList.add('is-hidden');
-    document.body.classList.remove('is-opening-active');
   }
 
   /* -------------------------------------------------------
@@ -168,40 +137,6 @@ function startApp(data) {
     }
 
     return filtered;
-  }
-
-  /* -------------------------------------------------------
-     Rendering: Top Genre Directory Index
-  ------------------------------------------------------- */
-  function renderGenreIndex() {
-    const counts = {};
-    EVENTS.forEach((ev) => {
-      counts[ev.category] = (counts[ev.category] || 0) + 1;
-    });
-
-    const genreList = Object.values(CATEGORIES).filter((cat) => cat.id !== 'all');
-    genreIndexGrid.innerHTML = genreList
-      .map((cat) => {
-        return `
-          <button
-            type="button"
-            class="genre-index-card"
-            data-index-cat="${cat.id}"
-            style="--genre-color:${cat.color}; --genre-bg:${cat.bg};"
-          >
-            <span class="genre-index-icon">${cat.icon}</span>
-            <span class="genre-index-text">
-              <strong>${cat.label}</strong>
-              <small>${cat.subtitle}</small>
-            </span>
-            <span class="genre-index-meta">
-              <span class="genre-index-count">${counts[cat.id] || 0}件</span>
-              <span class="genre-index-arrow" aria-hidden="true">→</span>
-            </span>
-          </button>
-        `;
-      })
-      .join('');
   }
 
   /* -------------------------------------------------------
@@ -676,9 +611,6 @@ function startApp(data) {
      Event Bindings
   ------------------------------------------------------- */
   function bindEvents() {
-    skipOpeningBtn.addEventListener('click', closeOpeningAnimation);
-    replayOpeningBtn.addEventListener('click', startOpeningAnimation);
-
     // Search
     searchForm.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -694,35 +626,7 @@ function startApp(data) {
       renderEventsGrid();
     });
 
-    // Top Genre Directory Index
-    function jumpToCategory(categoryId) {
-      state.category = categoryId || 'all';
-      renderCategoryTabs();
-      renderEventsGrid();
-      document.getElementById('events').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    genreIndexGrid.addEventListener('click', (e) => {
-      const card = e.target.closest('[data-index-cat]');
-      if (card) jumpToCategory(card.dataset.indexCat);
-    });
-
-    if (genreAllBtn) {
-      genreAllBtn.addEventListener('click', () => {resetAllFilters();jumpToCategory('all')});
-    }
-
-    // Mood Guide
-    moodChips.forEach((chip) => {
-      chip.addEventListener('click', () => {
-        const mood = chip.dataset.mood;
-        moodChips.forEach((c) => c.classList.toggle('is-active', c === chip));
-        const matched = EVENTS.filter((ev) => ev.category === mood || (mood === 'festival' && ev.category === 'culture')).slice(0, 3);
-        showMoodRecommendations(`✨ 「${chip.querySelector('strong').textContent}」気分におすすめ！`, matched);
-      });
-    });
-
     randomPickBtn.addEventListener('click', () => {
-      moodChips.forEach((c) => c.classList.remove('is-active'));
       const shuffled = Navi.sample(EVENTS);
       showMoodRecommendations('🎲 おまかせガチャの結果！おすすめのお出かけ先はこちら', shuffled);
     });
@@ -730,8 +634,7 @@ function startApp(data) {
     moodResultBox.addEventListener('click', (e) => {
       if (e.target.id === 'close-mood-result') {
         moodResultBox.hidden = true;
-        moodChips.forEach((c) => c.classList.remove('is-active'));
-        return;
+          return;
       }
       const card = e.target.closest('[data-event-id]');
       if (card) openEventModal(card.dataset.eventId);
@@ -910,7 +813,6 @@ function startApp(data) {
      Initialize App
   ------------------------------------------------------- */
   function init() {
-    renderGenreIndex();
     renderPickups();
     renderCategoryTabs();
     renderAreaPills();
@@ -920,9 +822,7 @@ function startApp(data) {
     updateFavoritesUI();
     bindEvents();
     initScrollReveal();
-    closeOpeningAnimation();
     document.addEventListener('keydown',ev=>{
-      if(ev.key==='Escape')closeOpeningAnimation();
       if(ev.key!=='Tab')return;
       const root=!eventModal.hidden?eventModal:!favoritesDrawer.hidden?favoritesDrawer:null;
       if(!root)return;
