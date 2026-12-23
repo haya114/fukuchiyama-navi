@@ -15,6 +15,7 @@ async function boot(){
   info.textContent='直接開くときは、解凍したフォルダの Preview.html をご利用ください。';return;
  }
  document.querySelector('main').hidden=false;
+ initOpening();
  Shops.load();
  let data;
  try{
